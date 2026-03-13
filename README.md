@@ -71,7 +71,7 @@ escolajpa/
                     │────────────│◄─────│────────────────────│
                     │ id         │      │ id                 │
                     │ nome       │      │ nome               │
-                    │ cargaHor.. │      │ especialidade      │
+                    │ cargaHoraria│      │ especialidade      │
                     └────────────┘      └────────────────────┘
 ```
 
