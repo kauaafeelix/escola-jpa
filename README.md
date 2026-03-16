@@ -205,4 +205,4 @@ Content-Type: application/json
 
 ## 👤 Autor
 
-Feito com 💙 por **[kauaafeelix](https://github.com/kauaafeelix)**
+Feito por **[kauaafeelix](https://github.com/kauaafeelix)**
